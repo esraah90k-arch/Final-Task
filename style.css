@@ -1,0 +1,25 @@
+body{
+    background-color: antiquewhite; color: #222;
+    margin: 0; line-height: 1.8; font-size: 17px; 
+}
+header{
+    background-color: #1a3a5f; color: white; 
+    text-align: center; padding: 20px; 
+}
+h1{
+    font-size: 30px; 
+}
+h2{
+    color: #1a3a5f; 
+}
+h3{
+    color: #2a5a8a; 
+}
+div, section{
+    background-color: white; padding: 20px; margin: 20px; 
+    border: 1px solid #ccc; border-radius: 10px; 
+}
+button{
+    background-color: #1a3a5f; color: white; padding: 10px; 
+    font-size: 16px; border-redius: 8px; 
+}
